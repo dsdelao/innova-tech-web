@@ -53,7 +53,7 @@ export const landingProps: InkOrbitSaasTemplateProps = {
       "No entregamos y desaparecemos: desplegamos, operamos y damos soporte a los sistemas que sostienen tu operación todos los días.",
     // Literal del sitio: el CTA primario de la portada apunta a Calendly
     // (ver onStartTrial más abajo).
-    primaryCta: "Agenda tu diagnóstico gratis",
+    primaryCta: "Conversemos sobre su operación crítica",
     // Literal del secundario de la portada ("Ver cómo trabajamos ↓"),
     // sin la flecha decorativa. Abre el diálogo de metodología.
     secondaryCta: "Ver cómo trabajamos",
@@ -83,7 +83,7 @@ export const landingProps: InkOrbitSaasTemplateProps = {
     collaboration: {
       title: "Inteligencia Artificial Privada",
       description:
-        "IA desplegada dentro de tu perímetro: tus datos no salen de tus servidores. Modelos, agentes y automatización con control total.",
+        "IA desplegada dentro de tu perímetro (on-premise) con Open WebUI propio: tus datos no salen de tus servidores. Modelos, agentes y automatización con control total.",
     },
     // DOM-02 // DEFENSA
     reports: {
@@ -155,7 +155,7 @@ export const landingProps: InkOrbitSaasTemplateProps = {
     {
       question: "¿Qué significa que la IA esté desplegada dentro de tu perímetro?",
       answer:
-        "IA desplegada dentro de tu perímetro: tus datos no salen de tus servidores. Modelos, agentes y automatización con control total. Desplegamos Open WebUI en infraestructura propia, con modelos y datos bajo control del cliente.",
+        "IA desplegada dentro de tu perímetro (on-premise) con Open WebUI propio: tus datos no salen de tus servidores. Modelos, agentes y automatización con control total. Desplegamos Open WebUI en infraestructura propia, con modelos y datos bajo control del cliente.",
     },
     // PROPUESTA — respuesta: literales de telemetría de portada.
     {
@@ -217,7 +217,7 @@ export const landingProps: InkOrbitSaasTemplateProps = {
 
   /* ----------------------------------------------------------------- footer */
   // Alineado al bloque de marca del footer vigente de index.html.
-  footerTagline: "Construimos, operamos y damos soporte a la tecnología de nuestros clientes. Desde 1998.",
+  footerTagline: "Construimos, operamos y damos soporte a los sistemas que sostienen su operación. Desde 1998. Cobertura en toda la República Mexicana.",
 
   footerColumns: [
     {
@@ -250,7 +250,7 @@ export const landingProps: InkOrbitSaasTemplateProps = {
       links: [
         { label: "Escríbenos por el formulario", href: CONTACT_URL },
         { label: "admin@innova-tech.com.mx", href: "mailto:admin@innova-tech.com.mx" },
-        { label: "Agendar diagnóstico", href: CALENDLY_URL },
+        { label: "Conversemos sobre su operación crítica", href: CALENDLY_URL },
         // Ruta verificada en el sitio real (footer -> Aviso de privacidad).
         { label: "Aviso de privacidad", href: PRIVACY_URL },
       ],
