@@ -105,7 +105,7 @@ def check_sources(root: Path) -> int:
     for domain in SOURCE_LINKS:
         if domain not in html:
             return fail(f"falta enlace a organismo o fuente: {domain}")
-    if "cifras reclamadas por los atacantes" not in html:
+    if "no estaban verificadas" not in html and "no verificada" not in html:
         return fail("falta advertencia sobre cifras no verificadas de Canvas")
     return ok("sources")
 
