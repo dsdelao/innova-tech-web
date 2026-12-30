@@ -888,11 +888,17 @@ ul { list-style: none; }
 }
 
 @media (max-width: 768px) {
-    .navbar__toggle { display: block; }
+    .navbar__toggle {
+        display: grid;
+        width: 44px;
+        height: 44px;
+        place-items: center;
+    }
     .navbar__panel {
         position: fixed;
         top: 0; right: 0;
-        height: 100vh;
+        height: 100dvh;
+        min-height: 100svh;
         width: min(80vw, 340px);
         background: var(--surface-raised);
         flex-direction: column;
@@ -1530,6 +1536,30 @@ ul { list-style: none; }
     transition: text-decoration-color 0.2s ease;
 }
 
+.nota-shell .eyebrow,
+.nota-share a,
+.nota-content a,
+.nota-section__number,
+.nota-table-wrap thead th {
+    color: #0E7490;
+}
+
+.nota-callout__label,
+.nota-action strong {
+    color: #B54708 !important;
+}
+
+.nota-action {
+    border-left-color: #B54708;
+}
+
+.nota-share a {
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+    padding: 0 0.5rem;
+}
+
 .nota-share a:hover,
 .nota-share a:focus-visible {
     text-decoration-color: currentColor;
@@ -1546,7 +1576,7 @@ ul { list-style: none; }
 }
 
 .nota-content a {
-    color: var(--cyan);
+    color: #0E7490;
     text-decoration: underline;
     text-decoration-color: rgba(34, 211, 238, 0.4);
     text-underline-offset: 0.18em;
@@ -1580,7 +1610,7 @@ ul { list-style: none; }
     font-size: 0.72rem !important;
     letter-spacing: 0.12em;
     text-transform: uppercase;
-    color: var(--cyan) !important;
+    color: #B54708 !important;
 }
 
 .nota-section {
@@ -1593,7 +1623,7 @@ ul { list-style: none; }
     margin-bottom: 0.75rem !important;
     font-family: var(--font-mono);
     font-size: 0.78rem !important;
-    color: var(--cyan);
+    color: #0E7490;
     letter-spacing: 0.12em;
 }
 
@@ -1650,6 +1680,7 @@ ul { list-style: none; }
 
 .nota-table-wrap {
     overflow-x: auto;
+    scrollbar-gutter: stable;
     margin: 2rem 0;
     border: 1px solid var(--line);
 }
@@ -1684,7 +1715,7 @@ ul { list-style: none; }
     font-size: 0.7rem;
     letter-spacing: 0.08em;
     text-transform: uppercase;
-    color: var(--cyan);
+    color: #0E7490;
     background: var(--surface);
 }
 
@@ -1784,6 +1815,10 @@ ul { list-style: none; }
         margin-bottom: 3rem;
         padding-bottom: 1rem;
         border-bottom: 1px solid var(--line);
+    }
+
+    .nota-table-wrap {
+        padding-bottom: 0.5rem;
     }
 
     .nota-share__label {

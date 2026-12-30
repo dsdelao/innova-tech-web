@@ -55,6 +55,7 @@ def check_page(root: Path) -> int:
         'rel="canonical"',
         'id="main"',
         "Fuentes y referencias",
+        "Phishing escolar tras la brecha reclamada de Canvas",
     )
     for text in required:
         if text not in html:
@@ -64,6 +65,23 @@ def check_page(root: Path) -> int:
     if "<table" not in html or "<caption" not in html:
         return fail("falta la tabla accesible de acciones por perfil")
     return ok("page")
+
+
+def check_style(root: Path) -> int:
+    css = (root / "css/style.css").read_text(encoding="utf-8")
+    required = (
+        "#0E7490",
+        "#B54708",
+        "min-height: 44px",
+        "height: 44px",
+        "height: 100dvh",
+        "min-height: 100svh",
+        "scrollbar-gutter: stable",
+    )
+    for text in required:
+        if text not in css:
+            return fail(f"falta mejora responsive/accesible en CSS: {text}")
+    return ok("style")
 
 
 def check_assets(root: Path) -> int:
@@ -118,7 +136,7 @@ def ok(name: str) -> int:
 def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("root", nargs="?", default=".")
-    parser.add_argument("suite", choices=("page", "assets", "nav", "sources", "all"))
+    parser.add_argument("suite", choices=("page", "assets", "nav", "sources", "style", "all"))
     args = parser.parse_args()
     root = Path(args.root)
     checks = {
@@ -126,6 +144,7 @@ def main() -> int:
         "assets": check_assets,
         "nav": check_nav,
         "sources": check_sources,
+        "style": check_style,
     }
     suites = checks.values() if args.suite == "all" else (checks[args.suite],)
     for check in suites:
