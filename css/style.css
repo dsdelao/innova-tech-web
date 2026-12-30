@@ -1424,3 +1424,384 @@ ul { list-style: none; }
     margin-right: 0.35rem;
     opacity: 0.8;
 }
+
+/* ============================================================
+   NOTA EDITORIAL — Ciberseguridad para la vida diaria
+   ============================================================ */
+.skip-link {
+    position: absolute;
+    left: -9999px;
+    top: 1rem;
+    z-index: 1001;
+    padding: 0.75rem 1rem;
+    background: var(--cyan);
+    color: #04101A;
+    font-weight: 600;
+}
+
+.skip-link:focus {
+    left: 1rem;
+}
+
+.nota-shell {
+    max-width: var(--nota-wide, 1120px);
+    margin: 0 auto;
+    padding: 9rem 1.5rem 6rem;
+}
+
+.nota-hero {
+    max-width: 52rem;
+    padding: 2rem 0 4rem;
+    border-bottom: 1px solid var(--line);
+}
+
+.nota-hero__meta {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-bottom: 2rem;
+}
+
+.nota-hero__date,
+.nota-hero__byline,
+.nota-section__audience,
+.nota-credit {
+    color: var(--ink-dim);
+    font-size: 0.88rem;
+}
+
+.nota-hero h1 {
+    max-width: 16ch;
+    margin-bottom: 1.5rem;
+    font-size: clamp(2.5rem, 6vw, 5rem);
+    line-height: 1.04;
+    letter-spacing: -0.04em;
+}
+
+.nota-hero__lead {
+    max-width: 42rem;
+    color: var(--ink-dim);
+    font-size: clamp(1.05rem, 2vw, 1.3rem);
+    line-height: 1.65;
+}
+
+.nota-hero__byline {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 1.5rem;
+    margin-top: 2rem;
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+    letter-spacing: 0.04em;
+}
+
+.nota-layout {
+    display: grid;
+    grid-template-columns: 8rem minmax(0, var(--nota-max, 760px));
+    gap: 3rem;
+    justify-content: center;
+    padding-top: 4rem;
+}
+
+.nota-share {
+    align-self: start;
+    position: sticky;
+    top: 7rem;
+    display: grid;
+    gap: 0.75rem;
+    padding-top: 0.25rem;
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+}
+
+.nota-share__label {
+    margin-bottom: 0.25rem;
+    color: var(--ink-dim);
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+}
+
+.nota-share a {
+    color: var(--cyan);
+    text-decoration: underline;
+    text-decoration-color: transparent;
+    text-underline-offset: 0.2em;
+    transition: text-decoration-color 0.2s ease;
+}
+
+.nota-share a:hover,
+.nota-share a:focus-visible {
+    text-decoration-color: currentColor;
+}
+
+.nota-content {
+    min-width: 0;
+    font-size: 1.05rem;
+}
+
+.nota-content p {
+    margin-bottom: 1.5rem;
+    line-height: 1.75;
+}
+
+.nota-content a {
+    color: var(--cyan);
+    text-decoration: underline;
+    text-decoration-color: rgba(34, 211, 238, 0.4);
+    text-underline-offset: 0.18em;
+}
+
+.nota-content a:hover {
+    text-decoration-color: currentColor;
+}
+
+.nota-intro {
+    font-size: 1.22rem;
+    color: var(--ink);
+}
+
+.nota-callout {
+    margin: 3rem 0 4rem;
+    padding: 2rem;
+    border-left: 0.25rem solid var(--cyan);
+    background: var(--surface);
+}
+
+.nota-callout p:last-child {
+    margin-bottom: 0;
+    font-size: 1.25rem;
+    color: var(--ink);
+}
+
+.nota-callout__label {
+    margin-bottom: 0.75rem !important;
+    font-family: var(--font-mono);
+    font-size: 0.72rem !important;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--cyan) !important;
+}
+
+.nota-section {
+    position: relative;
+    padding: 4rem 0 3rem;
+    border-top: 1px solid var(--line);
+}
+
+.nota-section__number {
+    margin-bottom: 0.75rem !important;
+    font-family: var(--font-mono);
+    font-size: 0.78rem !important;
+    color: var(--cyan);
+    letter-spacing: 0.12em;
+}
+
+.nota-section h2,
+.nota-sources h2 {
+    margin-bottom: 0.75rem;
+    font-size: clamp(1.75rem, 4vw, 2.7rem);
+    line-height: 1.12;
+    letter-spacing: -0.025em;
+}
+
+.nota-section__audience {
+    margin-bottom: 1.5rem !important;
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.nota-action {
+    margin: 2rem 0;
+    padding: 1.25rem 1.5rem;
+    background: var(--surface-raised);
+    border-left: 0.25rem solid var(--nota-warn, #F97316);
+    color: var(--ink);
+}
+
+.nota-action strong {
+    color: var(--nota-warn, #F97316);
+}
+
+.nota-figure {
+    margin: 2rem 0 2.5rem;
+}
+
+.nota-figure img {
+    width: 100%;
+    height: auto;
+    max-height: 34rem;
+    object-fit: cover;
+    border: 1px solid var(--line);
+}
+
+.nota-figure--compact img {
+    max-width: 42rem;
+}
+
+.nota-figure figcaption {
+    margin-top: 0.75rem;
+    color: var(--ink-dim);
+    font-size: 0.78rem;
+    line-height: 1.5;
+}
+
+.nota-table-wrap {
+    overflow-x: auto;
+    margin: 2rem 0;
+    border: 1px solid var(--line);
+}
+
+.nota-table-wrap table {
+    width: 100%;
+    min-width: 38rem;
+    border-collapse: collapse;
+    font-size: 0.92rem;
+}
+
+.nota-table-wrap caption {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+}
+
+.nota-table-wrap th,
+.nota-table-wrap td {
+    padding: 1rem;
+    border-bottom: 1px solid var(--line);
+    text-align: left;
+    vertical-align: top;
+    line-height: 1.55;
+}
+
+.nota-table-wrap thead th {
+    font-family: var(--font-mono);
+    font-size: 0.7rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--cyan);
+    background: var(--surface);
+}
+
+.nota-table-wrap tbody th {
+    width: 30%;
+    color: var(--ink);
+}
+
+.nota-table-wrap tbody td {
+    color: var(--ink-dim);
+}
+
+.nota-table-wrap tr:last-child th,
+.nota-table-wrap tr:last-child td {
+    border-bottom: 0;
+}
+
+.nota-cta {
+    margin-top: 3rem;
+    padding: 2rem;
+    background: var(--surface-raised);
+}
+
+.nota-cta h2 {
+    max-width: 18ch;
+    margin-bottom: 1rem;
+}
+
+.nota-cta p:not(.eyebrow) {
+    max-width: 38rem;
+    color: var(--ink-dim);
+}
+
+.nota-sources {
+    margin-top: 4rem;
+    padding-top: 2rem;
+    border-top: 1px solid var(--line);
+}
+
+.nota-sources p,
+.nota-sources li {
+    color: var(--ink-dim);
+    font-size: 0.9rem;
+}
+
+.nota-sources ul {
+    padding-left: 1.25rem;
+    list-style: disc;
+}
+
+.nota-sources li {
+    margin-bottom: 0.75rem;
+    line-height: 1.55;
+}
+
+.nota-credit {
+    margin-top: 2rem;
+    padding-top: 1rem;
+    border-top: 1px solid var(--line);
+    font-size: 0.75rem;
+}
+
+.nota-shell a:focus-visible,
+.nota-shell button:focus-visible {
+    outline: 2px solid var(--cyan);
+    outline-offset: 4px;
+}
+
+@media (max-width: 760px) {
+    .nota-shell {
+        padding: 7rem 1rem 4rem;
+    }
+
+    .nota-hero {
+        padding-top: 1rem;
+    }
+
+    .nota-hero__meta {
+        display: block;
+    }
+
+    .nota-hero__date {
+        margin-top: 0.75rem;
+    }
+
+    .nota-layout {
+        display: block;
+        padding-top: 2.5rem;
+    }
+
+    .nota-share {
+        position: static;
+        display: flex;
+        flex-wrap: wrap;
+        align-items: baseline;
+        gap: 0.75rem 1rem;
+        margin-bottom: 3rem;
+        padding-bottom: 1rem;
+        border-bottom: 1px solid var(--line);
+    }
+
+    .nota-share__label {
+        width: 100%;
+    }
+
+    .nota-callout,
+    .nota-cta {
+        padding: 1.5rem;
+    }
+
+    .nota-section {
+        padding-top: 3rem;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .nota-share a {
+        transition: none;
+    }
+}
