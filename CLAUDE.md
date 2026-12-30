@@ -9,9 +9,9 @@ Key routing rules:
 - Design system/plan review → invoke /design-consultation or /plan-design-review
 - Full review pipeline → invoke /autoplan
 - Bugs/errors → invoke /systematic-debugging
-- QA/testing site behavior → invoke /gstack-browse or /gstack-qa
+- QA/testing site behavior → invoke /gstack-browse
 - Code review/diff check → invoke /review
-- Visual polish → invoke /gstack-design-review
+- Visual polish → invoke /reviewing-interface-quality
 - Ship/deploy/PR → invoke /ship or /land-and-deploy
 - Save progress → invoke /context-save
 - Resume context → invoke /context-restore
