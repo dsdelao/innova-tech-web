@@ -9,6 +9,7 @@ id_ed25519*
 .git-credentials
 
 # arboles temporales de trabajo
+.worktrees/
 __pycache__/
 *.pyc
 node_modules/

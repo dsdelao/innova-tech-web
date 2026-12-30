@@ -351,8 +351,8 @@ const D_HERO: InkHero = {
   titleTop: "Software, soporte y consultoría que no se detienen en la entrega",
   titleAccent: ["Inteligencia Artificial Privada", "Ciberseguridad de Defensa", "Infraestructura Crítica"],
   description:
-    "No entregamos y desaparecemos: desplegamos, operamos y damos soporte a los sistemas que sostienen su operación todos los días.",
-  primaryCta: "Agenda tu diagnóstico gratis",
+    "Operamos y damos soporte a los sistemas que sostienen su operación todos los días. Construimos, desplegamos y nos quedamos para mantenerlos en producción.",
+  primaryCta: "Conversemos sobre su operación crítica",
   secondaryCta: "Ver cómo trabajamos",
   sculptureHint: "Arrastra para girar · Haz clic para recrear",
 }
@@ -363,7 +363,7 @@ const D_FEATURES: InkFeatures = {
   collaboration: {
     title: "Inteligencia Artificial Privada",
     description:
-      "IA desplegada dentro de su perímetro: sus datos no salen de sus servidores. Modelos, agentes y automatización con control total.",
+      "IA desplegada dentro de su perímetro (on-premise) con Open WebUI propio: sus datos no salen de sus servidores. Modelos, agentes y automatización con control total.",
   },
   // DOM-02 // DEFENSA
   reports: {
@@ -1648,7 +1648,7 @@ export default function InkOrbitSaasTemplate({
   about,
   faq = D_FAQ,
   cta,
-  footerTagline = "Construimos, operamos y damos soporte a la tecnología de nuestros clientes. Desde 1998.",
+  footerTagline = "Construimos, operamos y damos soporte a los sistemas que sostienen su operación. Desde 1998. Cobertura en toda la República Mexicana.",
   // Sin columnas por defecto: la plantilla traía enlaces inventados ("Empleo",
   // "Blog", "Novedades", "Términos") apuntando a "#". Las reales va en content.ts.
   footerColumns = [],
@@ -1835,8 +1835,7 @@ export default function InkOrbitSaasTemplate({
             <Brackets />
             <nav className="nf-navbar" aria-label="Principal">
               <a className="nf-brand" href="#home" onClick={go("home")}>
-                <Mark size={18} />
-                {brand}
+                <img src="/img/logo.png" alt="Innova-Tech" height={22} width={198} style={{ height: "22px", width: "auto" }} />
               </a>
               <div className="nf-links" ref={linksRef}>
                 {nav.map(navLink)}
@@ -1909,7 +1908,7 @@ export default function InkOrbitSaasTemplate({
                     </span>
                   ))}
                 </span>
-                <span>Sistemas en producción desde 1998</span>
+                <span>Operando desde 1998 · Cobertura en toda la República Mexicana</span>
               </div>
             </div>
           </div>
@@ -2008,8 +2007,7 @@ export default function InkOrbitSaasTemplate({
           <div className="nf-foot">
             <div>
               <a className="nf-brand" href="#home" onClick={go("home")}>
-                <Mark size={18} />
-                {brand}
+                <img src="/img/logo.png" alt="Innova-Tech" height={28} width={198} style={{ height: "28px", width: "auto" }} />
               </a>
               <p className="nf-foot-tag">{footerTagline}</p>
             </div>
