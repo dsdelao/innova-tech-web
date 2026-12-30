@@ -40,4 +40,7 @@
     <loc>https://innova-tech.com.mx/en/proyectos.html</loc>
     <xhtml:link rel="alternate" hreflang="es" href="https://innova-tech.com.mx/proyectos.html"/> <xhtml:link rel="alternate" hreflang="en" href="https://innova-tech.com.mx/en/proyectos.html"/>
   </url>
+  <url>
+    <loc>https://innova-tech.com.mx/notas/ciberseguridad-vida-diaria.html</loc>
+  </url>
 </urlset>
